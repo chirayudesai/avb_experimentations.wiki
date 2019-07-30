@@ -11,13 +11,13 @@ The process of installing a custom operating system involves unlocking the bootl
 
 These are the devices which are currently known to support re-locking the bootloader with a custom OS installed. There are more devices which support this functionality, contributions are welcome.
 
-|Device Name|Codename|Version|Restrictions|
-|:-:|:-:|:-:|:-:|
-|[[Google Pixel and Pixel XL]]|sailfish and marlin|1.0|-|
-|[[Google Pixel 2 and Pixel 2 XL]]|walleye and taimen|2.0|-|
-|[[Google Pixel 3 and Pixel 3 XL]]|blueline and crosshatch|2.0|-|
-|[[Google Pixel 3a and Pixel 3a XL]]|sargo and bonito|2.0|-|
-|[[Xiaomi Mi A2]]|jasmine_sprout|1.0|Oreo bootloader?|
+|Device Name|Codename|Version|Rollback Protection|Restrictions|
+|:-:|:-:|:-:|:-:|:-:|
+|[[Google Pixel and Pixel XL]]|sailfish and marlin|1.0|x|-|
+|[[Google Pixel 2 and Pixel 2 XL]]|walleye and taimen|2.0|✓|-|
+|[[Google Pixel 3 and Pixel 3 XL]]|blueline and crosshatch|2.0|✓|-|
+|[[Google Pixel 3a and Pixel 3a XL]]|sargo and bonito|2.0|✓|-|
+|[[Xiaomi Mi A2]]|jasmine_sprout|1.0|?|Oreo bootloader?|
 
 ### Notes
 1. Format copied from https://github.com/phhusson/treble_experimentations/wiki
