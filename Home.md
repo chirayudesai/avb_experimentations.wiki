@@ -12,7 +12,7 @@ The process of installing a custom operating system involves unlocking the bootl
 These are the devices which are currently known to support re-locking the bootloader with a custom OS installed. There are more devices which support this functionality, contributions are welcome.
 
 |Device Name|Codename|Version|Restrictions|
-|:-:|:-:|:-:|:-:|\
+|:-:|:-:|:-:|:-:|
 |[[Google Pixel and Pixel XL]]|sailfish and marlin|1.0|-|
 |[[Google Pixel 2 and Pixel 2 XL]]|walleye and taimen|2.0|-|
 |[[Google Pixel 3 and Pixel 3 XL]]|blueline and crosshatch|2.0|-|
