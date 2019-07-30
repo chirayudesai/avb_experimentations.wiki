@@ -5,7 +5,7 @@ The process of installing a custom operating system involves unlocking the bootl
 ### Versions - TODO add more details
 1.0: Public key hardcoded in kernel.
 
-2.0: Public key flashed to a dedicated partition on device.
+2.0: Public key flashed to a dedicated partition on device. Also known as Android Verified Boot.
 
 ### Device List
 
