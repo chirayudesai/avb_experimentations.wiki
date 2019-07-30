@@ -1,16 +1,18 @@
-### What is Verified Boot / AVB / etc?
+### Basics
 
-See the [[FAQ]].
+The process of installing a custom operating system involves unlocking the bootloader, which if left that way, means that anybody with physical access to the device could replace the OS / make modifications and it wouldn't be easy to detect. We can re-lock the bootloader after installation on some devices, which provides a level of security similar to what you would have with the default OS, making it such that updates need to be signed by a private key. For more details about this, see the [[FAQ]].
 
-### Versions
+### Versions - TODO add more details
 1.0: Public key hardcoded in kernel.
 
 2.0: Public key flashed to a dedicated partition on device.
 
 ### Device List
 
+These are the devices which are currently known to support re-locking the bootloader with a custom OS installed. There are more devices which support this functionality, contributions are welcome.
+
 |Device Name|Codename|Version|Restrictions|
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|\
 |[[Google Pixel and Pixel XL]]|sailfish and marlin|1.0|-|
 |[[Google Pixel 2 and Pixel 2 XL]]|walleye and taimen|2.0|-|
 |[[Google Pixel 3 and Pixel 3 XL]]|blueline and crosshatch|2.0|-|
