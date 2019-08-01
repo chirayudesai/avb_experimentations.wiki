@@ -12,5 +12,5 @@ Known Working: V9.6.17.0.ODIMIFE (Oreo)
 
 Broken: V10.0.1.0.PDIMIFJ and above (All Pie builds)
 
-### References
+### Links
 1. https://forum.xda-developers.com/mi-a2/how-to/ota-v9-6-5-0-odimife-t3823445
