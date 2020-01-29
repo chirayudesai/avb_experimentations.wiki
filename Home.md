@@ -19,6 +19,7 @@ These are the devices which are currently known to support re-locking the bootlo
 |[[Google Pixel 3a and Pixel 3a XL]]|sargo and bonito|2.0|✓|-|
 |[[Xiaomi Mi A2]]|jasmine_sprout|1.0|?|Oreo bootloader?|
 |[[Xiaomi Mi A3]]|laurel_sprout|2.0|?|?|
+|[[Motorola Moto X4]]|payton||?|?|
 
 ### Notes
 1. Format copied from https://github.com/phhusson/treble_experimentations/wiki
